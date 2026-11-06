@@ -1,0 +1,8 @@
+2026-11-06T11:28:52.9197411+08:00 launcher started
+2026-11-06T11:28:52.9207407+08:00 executable=C:\Program Files\WindowsApps\OpenAI.Codex_26.1029.7803.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe
+2026-11-06T11:28:52.9207407+08:00 userData=<USERPROFILE>\AppData\Roaming\Codex\web\Codex
+2026-11-06T11:28:52.9515063+08:00 startedPid=15368
+2026-11-06T11:29:56.5313341+08:00 target=app://-/index.html
+2026-11-06T11:29:58.0085578+08:00 patchResult=True
+2026-11-06T11:30:01.0203417+08:00 verification={"hasRoot":true,"hasClient":true,"enableI18n":true,"lang":"en"}
+

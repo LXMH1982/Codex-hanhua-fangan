@@ -84,6 +84,12 @@ Windows 版 ChatGPT 桌面客户端通常已经包含简体中文资源，但在
 | `SECURITY.md` | 安全边界与漏洞报告方式 |
 | `CHANGELOG.md` | 项目变更记录 |
 
+### 2026-11-06 交付材料
+
+- [`deliverables/2026-11-06/REPRODUCE.md`](deliverables/2026-11-06/REPRODUCE.md)：供其他 AI 复刻操作的完整手册。
+- [`deliverables/2026-11-06/ChatGPT桌面中文化复现包.zip`](deliverables/2026-11-06/ChatGPT桌面中文化复现包.zip)：包含脚本、清单、校验和与验收证据的完整压缩包。
+- [`deliverables/2026-11-06/AI生成故障指南/`](deliverables/2026-11-06/AI生成故障指南/)：故障复盘、复现文档和可独立使用的交付包。
+
 ## 环境要求
 
 - Windows 10 或 Windows 11。

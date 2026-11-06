@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-06",
+  "target": {
+    "product": "ChatGPT for Windows",
+    "packageName": "OpenAI.Codex",
+    "packageFamilyName": "OpenAI.Codex_2p2nqsd0c76g0",
+    "verifiedVersion": "26.1029.7803.0",
+    "scope": "interface-language-only"
+  },
+  "configuration": {
+    "configFile": "%USERPROFILE%\\.codex\\config.toml",
+    "table": "desktop",
+    "key": "localeOverride",
+    "value": "zh-CN"
+  },
+  "statsigRecovery": {
+    "logicalUserData": "%APPDATA%\\Codex\\web\\Codex",
+    "msixUserData": "%LOCALAPPDATA%\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\Roaming\\Codex\\web\\Codex",
+    "requiredWhen": "EXDEV or Failed to initialize host Statsig identity",
+    "fileName": "statsig-state.json",
+    "jsonKey": "statsig-stable-id",
+    "stableIdPolicy": "generate-new-guid-on-target"
+  },
+  "runtimePatch": {
+    "host": "127.0.0.1",
+    "defaultPort": 9321,
+    "featureLayerId": "72216192",
+    "parameter": "enable_i18n",
+    "requiredValue": true,
+    "rendererUpdate": "StatsigClient.updateUserSync"
+  },
+  "entryPoints": {
+    "install": "scripts/install-chatgpt-zh-cn.ps1",
+    "launch": "scripts/launch-chatgpt-zh-cn.ps1",
+    "silentLaunch": "scripts/launch-chatgpt-zh-cn.vbs",
+    "uninstall": "scripts/uninstall-chatgpt-zh-cn.ps1"
+  },
+  "acceptance": {
+    "logFile": "scripts/chatgpt-zh-cn-cdp.log",
+    "requiredFields": {
+      "patchResult": true,
+      "hasRoot": true,
+      "hasClient": true,
+      "enableI18n": true
+    },
+    "manualChecks": [
+      "UI labels and menus are Simplified Chinese",
+      "reopening through the installed shortcut remains Chinese",
+      "chat history and sign-in remain intact"
+    ]
+  },
+  "constraints": [
+    "Do not patch app.asar",
+    "Do not redistribute a machine-specific stable ID",
+    "WebSocket and debug port must remain loopback-only",
+    "Internal layer IDs may change after application updates"
+  ]
+}
